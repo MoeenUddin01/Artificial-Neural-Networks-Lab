@@ -1,0 +1,5 @@
+Lab 04 — Compare Loss Functions
+
+MSE: 0.0750
+MAE: 0.2500
+BCE: 0.2990
