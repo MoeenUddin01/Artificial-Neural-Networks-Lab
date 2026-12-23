@@ -1,0 +1,8 @@
+Lab 07 — Banknote Authentication
+
+Samples and features: (1372, 4)
+
+Accuracy: 0.9855
+Precision: 0.9683
+Recall: 1.0000
+F1-score: 0.9839
