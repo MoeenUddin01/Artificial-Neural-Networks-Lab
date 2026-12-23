@@ -1,0 +1,16 @@
+Lab 09 — Heart Disease Prediction
+
+Samples and features: (303, 13)
+Missing feature values: 6
+
+Accuracy: 0.8026
+Precision: 0.8333
+Recall: 0.7143
+F1-score: 0.7692
+ROC AUC: 0.8571
+Example predictions (actual, predicted, probability):
+0 0 0.425
+0 0 0.45
+0 0 0.336
+1 1 0.677
+0 1 0.519
