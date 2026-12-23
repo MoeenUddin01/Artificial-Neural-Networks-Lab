@@ -1,0 +1,11 @@
+Lab 06 — Student Exam Performance
+
+Synthetic samples: 800
+
+MAE: 3.35 marks
+RMSE: 4.25 marks
+First five actual / predicted: [[75.56 75.27]
+ [68.16 63.84]
+ [49.55 56.64]
+ [83.58 79.68]
+ [70.97 75.1 ]]
