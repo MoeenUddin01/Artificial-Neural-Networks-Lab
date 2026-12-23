@@ -1,0 +1,6 @@
+Lab 08 — Energy Consumption Prediction
+
+Training / test samples: 15788 3947
+
+MAE: 103.53 Wh
+RMSE: 143.36 Wh
