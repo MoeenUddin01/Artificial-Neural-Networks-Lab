@@ -1,0 +1,6 @@
+Lab 01 — Artificial Neuron Outputs
+
+Weighted sum: 0.9000
+Neuron output: 0.7109
+
+Neuron output: 0.4750
