@@ -1,0 +1,9 @@
+Lab 05 — Wine Quality Classification
+
+Samples and features: (1599, 11)
+Class counts: {0: 744, 1: 855}
+
+Accuracy: 0.7406
+Precision: 0.7821
+Recall: 0.7135
+F1-score: 0.7462
