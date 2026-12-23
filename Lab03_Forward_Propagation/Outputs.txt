@@ -1,0 +1,9 @@
+Lab 03 — Forward Propagation
+
+Input shape: (2, 3) Hidden weights: (3, 4) Output weights: (4, 2)
+
+Hidden activations: [[0.     0.     0.3678 0.2466]
+ [0.     0.     0.3975 0.9378]]
+Predictions: [[0.4407 0.5593]
+ [0.3863 0.6137]]
+Predicted classes: [1 1]
