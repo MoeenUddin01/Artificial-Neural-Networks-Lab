@@ -1,0 +1,10 @@
+Lab 10 — Network Intrusion Detection
+
+Train / test records: 125973 22544
+Test class counts: {0: 9711, 1: 12833}
+
+Accuracy: 0.7725
+Precision: 0.9457
+Recall: 0.6369
+F1-score: 0.7612
+Example predictions (0 = normal, 1 = attack): [1 1 0 1 0 0 0 0 0 1]
