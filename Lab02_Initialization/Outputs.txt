@@ -1,0 +1,5 @@
+Lab 02 — Weight and Bias Initialization
+
+Random: final loss 0.2796, test accuracy 0.912
+Xavier: final loss 0.3824, test accuracy 0.881
+He: final loss 0.3267, test accuracy 0.894
